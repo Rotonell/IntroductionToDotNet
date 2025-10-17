@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntroductionToDotNet", "IntroductionToDotNet\IntroductionToDotNet.csproj", "{C153A8C5-ACFC-437A-9B90-1372BDFD38EE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C153A8C5-ACFC-437A-9B90-1372BDFD38EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C153A8C5-ACFC-437A-9B90-1372BDFD38EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C153A8C5-ACFC-437A-9B90-1372BDFD38EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C153A8C5-ACFC-437A-9B90-1372BDFD38EE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85D9C85E-371B-49B4-B68C-D54A513BD889}
+	EndGlobalSection
+EndGlobal
