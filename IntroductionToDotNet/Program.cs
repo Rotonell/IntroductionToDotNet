@@ -81,7 +81,7 @@ namespace IntroductionToDotNet
 				{
 					Console.Write("  ");
 				}
-				for(int j=0;j<size-i;j++)
+				for (int j = 0; j<size-i; j++)
 				{
 					Console.Write(" *");
 				}

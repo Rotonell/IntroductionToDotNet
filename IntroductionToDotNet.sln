@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36221.1 d17.14
+VisualStudioVersion = 17.14.36221.1
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntroductionToDotNet", "IntroductionToDotNet\IntroductionToDotNet.csproj", "{C153A8C5-ACFC-437A-9B90-1372BDFD38EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataTypes", "DataTypes\DataTypes.csproj", "{E0F0B01A-8FD4-4FD2-B12A-98EB579CC454}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game", "Game\Game.csproj", "{F26D3A54-4794-46ED-8660-4881EB80A595}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +19,14 @@ Global
 		{C153A8C5-ACFC-437A-9B90-1372BDFD38EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C153A8C5-ACFC-437A-9B90-1372BDFD38EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C153A8C5-ACFC-437A-9B90-1372BDFD38EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0F0B01A-8FD4-4FD2-B12A-98EB579CC454}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0F0B01A-8FD4-4FD2-B12A-98EB579CC454}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0F0B01A-8FD4-4FD2-B12A-98EB579CC454}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0F0B01A-8FD4-4FD2-B12A-98EB579CC454}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F26D3A54-4794-46ED-8660-4881EB80A595}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F26D3A54-4794-46ED-8660-4881EB80A595}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F26D3A54-4794-46ED-8660-4881EB80A595}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F26D3A54-4794-46ED-8660-4881EB80A595}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
