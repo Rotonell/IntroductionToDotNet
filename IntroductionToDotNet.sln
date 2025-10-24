@@ -9,6 +9,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataTypes", "DataTypes\Data
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game", "Game\Game.csproj", "{F26D3A54-4794-46ED-8660-4881EB80A595}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arrays", "Arrays\Arrays.csproj", "{F2888A02-D662-4E4A-B844-974B4DD882AC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calc", "Calc\Calc.csproj", "{3F67A98A-5714-485D-A8E7-15A54832A794}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +31,14 @@ Global
 		{F26D3A54-4794-46ED-8660-4881EB80A595}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F26D3A54-4794-46ED-8660-4881EB80A595}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F26D3A54-4794-46ED-8660-4881EB80A595}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2888A02-D662-4E4A-B844-974B4DD882AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2888A02-D662-4E4A-B844-974B4DD882AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2888A02-D662-4E4A-B844-974B4DD882AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2888A02-D662-4E4A-B844-974B4DD882AC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F67A98A-5714-485D-A8E7-15A54832A794}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F67A98A-5714-485D-A8E7-15A54832A794}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F67A98A-5714-485D-A8E7-15A54832A794}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F67A98A-5714-485D-A8E7-15A54832A794}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
